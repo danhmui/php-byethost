@@ -1,4 +1,4 @@
 <?php
-echo "<h1>Hello ByetHost - Version 1</h1>";
+echo "<h1>Hello ByetHost - Version 2222</h1>";
 phpinfo();
 ?>
